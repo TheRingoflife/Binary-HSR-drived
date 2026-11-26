@@ -34,13 +34,16 @@ TEXTS = {
         "subtitle": "Binary Endorsement-Style Classification",
         "description": (
             "This prototype uses a locked XGBoost model and three routinely "
-            "available on-pack nutrients to generate an approximate binary "
-            "HSR-derived classification for prepackaged ready foods."
+            "available on-pack nutrients to approximate constructed binary "
+            "Health Star Rating (HSR)-derived classifications for Chinese "
+            "ready foods. The binary task distinguishes the study-defined "
+            "Healthy and Unhealthy categories using a constructed HSR "
+            "threshold of 3.5 stars."
         ),
         "target_audience": "🎯 Intended Users",
         "audience_desc": (
-            "Designed for researchers and public-health practitioners exploring "
-            "food-supply monitoring in settings where complete HSR inputs are unavailable."
+            "Intended for researchers and public health practitioners investigating "
+            "reduced-input approaches to food classification in data-constrained settings."
         ),
         "problem_statement": "📊 Problem Statement",
         "problem_desc": (
@@ -49,19 +52,23 @@ TEXTS = {
         ),
         "solution": "💡 Prototype Approach",
         "solution_desc": (
-            "The locked model uses sodium, protein and energy to classify products "
-            "into Healthy or Unhealthy HSR-derived categories and provides "
-            "SHAP-based explanations of individual predictions."
+            "The locked XGBoost model uses sodium, protein and energy to predict "
+            "one of the two study-defined constructed HSR-derived categories "
+            "(Healthy or Unhealthy; threshold of 3.5 stars) and provides "
+            "SHAP-based explanations of individual model predictions."
         ),
         "mission": "🚀 Intended Application",
         "mission_desc": (
-            "This prototype demonstrates a reduced-input approach for exploratory "
-            "food-supply monitoring and comparisons among products within the same "
-            "ready-food category when complete inputs for direct HSR calculation "
-            "are unavailable. The Healthy and Unhealthy outputs are predicted labels "
-            "defined by the HSR threshold of 3.5 and should not be interpreted as "
-            "independent assessments of overall product healthfulness or as formal "
-            "Health Star Ratings."
+            "This prototype serves as a proof of concept for approximating "
+            "constructed binary HSR-derived classifications from reduced "
+            "on-pack inputs. The predicted Healthy and Unhealthy labels should "
+            "not be interpreted as formally calculated Health Star Ratings "
+            "or independent assessments of product healthfulness. External "
+            "validation against HSR ratings calculated from fully observed "
+            "inputs in independent samples and broader food categories is "
+            "required before exploratory food-supply monitoring, within-category "
+            "comparisons or consumer-facing and regulatory applications "
+            "can be considered."
         ),
         "input_variables": "🔢 Available On-Pack Input Variables",
         "protein_label": "Protein (g/100 g)",
@@ -122,12 +129,14 @@ TEXTS = {
         "title": "🍱 HSR衍生正面标签原型",
         "subtitle": "二分类推荐式标签",
         "description": (
-            "本原型使用已锁定的XGBoost模型，根据包装上常规标示的三项营养素，"
-            "为预包装即食食品生成近似的二分类HSR衍生结果。"
+            "本原型使用已锁定的XGBoost模型，根据食品包装上常规标示的三项营养素，"
+            "近似预测中国预制食品的构造HSR二分类衍生结果。"
+            "二分类任务以3.5星的构造HSR评分为界，将产品划分为研究定义的"
+            "“健康”和“不健康”类别。"
         ),
         "target_audience": "🎯 预期使用者",
         "audience_desc": (
-            "面向在缺少完整HSR计算所需信息的情况下，开展食品供应监测探索的"
+            "面向在数据受限情境下研究基于有限包装信息的食品分类方法的"
             "研究人员和公共卫生实践人员。"
         ),
         "problem_statement": "📊 问题陈述",
@@ -137,15 +146,18 @@ TEXTS = {
         ),
         "solution": "💡 原型方法",
         "solution_desc": (
-            "已锁定的模型使用钠、蛋白质和能量，将产品划分为“健康”或“不健康”"
-            "HSR衍生类别，并使用SHAP解释各输入变量对单次预测的贡献。"
+            "已锁定的XGBoost模型使用钠、蛋白质和能量三个预测变量，"
+            "近似预测两个研究定义的构造HSR衍生类别之一"
+            "（健康或不健康，以3.5星为界），并通过SHAP解释各输入变量"
+            "对模型预测输出的贡献。"
         ),
         "mission": "🚀 预期应用",
         "mission_desc": (
-            "当无法获得直接计算HSR所需的完整信息时，本原型展示了一种基于较少"
-            "输入的探索性食品供应监测方法，并可辅助比较同一即食食品类别内产品"
-            "的相对差异。“健康”和“不健康”仅指以HSR 3.5为界值定义的预测标签，"
-            "不代表对产品整体健康程度的独立评价，也不等同于正式的健康星级评分。"
+            "本原型旨在验证利用有限的食品包装信息近似预测构造HSR二分类衍生结果的可行性。"
+            "预测的“健康”和“不健康”标签不应被解释为正式计算得到的健康星级评分，"
+            "也不构成对产品健康程度的独立评价。"
+            "在考虑将该框架用于探索性食品供应监测、同类产品比较、面向消费者或监管应用之前，"
+            "仍需在独立样本和更广泛的食品类别中，基于完整观测输入计算的HSR评分进行外部验证。"
         ),
         "input_variables": "🔢 包装上可获得的输入变量",
         "protein_label": "蛋白质（g/100 g）",
